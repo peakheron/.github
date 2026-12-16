@@ -8,10 +8,10 @@ PeakHeron is an independent software studio founded in 2026 by Jansher Khan in P
 
 | Product | What it does | Link |
 | --- | --- | --- |
-| MarginMath | Free pricing, marketplace-fee and tax calculators for online sellers | [marginmath.pages.dev](https://marginmath.pages.dev/) |
-| Harf Keyboard | Free online Urdu and Pashto keyboard | [urdu-pashto-keyboard.pages.dev](https://urdu-pashto-keyboard.pages.dev/) |
-| KohNoor | Free travel guide to Northern Pakistan | [kohnoor.pages.dev](https://kohnoor.pages.dev/) |
-| CleanQuote | Quote and pricing tool for cleaning businesses (in development) | [Join the waitlist](https://peakheron.com/products/cleanquote) |
+| MarginMath | Free pricing, marketplace-fee and tax calculators for online sellers | [marginmath.peakheron.com](https://marginmath.peakheron.com/) |
+| Harf Keyboard | Free online Urdu and Pashto keyboard | [harf.peakheron.com](https://harf.peakheron.com/) |
+| KohNoor | Free travel guide to Northern Pakistan | [kohnoor.peakheron.com](https://kohnoor.peakheron.com/) |
+| CleanQuote | Quote and pricing tool for cleaning businesses | [cleanquote.peakheron.com](https://cleanquote.peakheron.com/) |
 
 ## Links
 
